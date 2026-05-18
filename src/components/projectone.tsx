@@ -5,21 +5,21 @@ const Projectone = () => {
   // Array of image paths - easier to manage
   const screenshots = [
     "/Screenshot (63).png",
-    "/public/Screenshot (64).png",
-    "/public/Screenshot (65).png",
-    "/public/Screenshot (66).png", // Fixed typo
-    "/public/Screenshot (67).png",
-    "/public/Screenshot (69).png",
-    "/public/image.png",
-    "/public/Screenshot (71).png",
-    "/public/Screenshot (72).png",
-    "/public/Screenshot (73).png",
-    "/public/Screenshot (74).png",
-    "/public/Screenshot (75).png",
-    "/public/Screenshot (76).png",
-    "/public/Screenshot (77).png",
-    "/public/Screenshot (79).png",
-    "/public/Screenshot (80).png"
+    "/Screenshot (64).png",
+    "/Screenshot (65).png",
+    "/Screenshot (66).png", // Fixed typo
+    "/Screenshot (67).png",
+    "/Screenshot (69).png",
+    "/image.png",
+    "/Screenshot (71).png",
+    "/Screenshot (72).png",
+    "/Screenshot (73).png",
+    "/Screenshot (74).png",
+    "/Screenshot (75).png",
+    "/Screenshot (76).png",
+    "/Screenshot (77).png",
+    "/Screenshot (79).png",
+    "/Screenshot (80).png"
   ];
 
   return (

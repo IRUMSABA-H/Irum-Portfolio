@@ -49,7 +49,7 @@ const About = () => {
             I focus on crafting intuitive user experiences, writing well-structured code, and continuously learning new tools to stay updated with modern web technologies.
           </p>
           <a
-            href="/public/Irum saba, resume.pdf.pdf"
+            href="/resume.pdf"
             download
             className="mt-6 inline-block px-6 py-3 bg-purple-600 text-white font-semibold rounded-lg hover:bg-purple-500 transition"
           >
